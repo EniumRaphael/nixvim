@@ -34,6 +34,7 @@
     autoindent = true;
     clipboard = "unnamed,unnamedplus";
     columns = 80;
+    expandtab = true;
     ignorecase = true;
     linebreak = true;
     list = true;
@@ -43,14 +44,14 @@
     relativenumber = true;
     ruler = true;
     scrolloff = 3;
-    shiftwidth = 4;
+    shiftwidth = 2;
     showmatch = true;
     smartindent = true;
     splitbelow = true;
     splitright = true;
     swapfile = false;
     syntax = "on";
-    tabstop = 4;
+    tabstop = 2;
     termguicolors = true;
     wrap = false;
   };
