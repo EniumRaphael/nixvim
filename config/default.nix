@@ -23,7 +23,6 @@
     ./plugins/tmux-navigator.nix
     ./plugins/treesitter.nix
     ./plugins/ts-comment.nix
-    ./plugins/wakkatime.nix
     ./plugins/which-key.nix
 
     ./plugins/lsp/default.nix
