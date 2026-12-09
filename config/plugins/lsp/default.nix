@@ -2,7 +2,6 @@
   imports = [
     ./arduino.nix
     ./asm.nix
-    ./asm.nix
     ./c-cpp.nix
     ./dart.nix
     ./docker.nix
