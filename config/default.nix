@@ -36,7 +36,7 @@
   extraPlugins = [
     (pkgs.vimUtils.buildVimPlugin {
       pname = "42header";
-      version = "latest";
+      version = "0-unstable-2024-09-19";
       src = pkgs.fetchgit {
         url = "https://github.com/42Paris/42header.git";
         rev = "9f51db5cc483951e257aece66f1f4ce3b14cdab1";
