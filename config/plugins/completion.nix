@@ -20,9 +20,6 @@
             name = "buffer";
           }
           {
-            name = "cmdline";
-          }
-          {
             name = "emoji";
           }
           {
@@ -44,7 +41,6 @@
       };
     };
     cmp-buffer.enable = true;
-    cmp-cmdline.enable = true;
     cmp-emoji.enable = true;
     cmp-git.enable = true;
     cmp-nvim-lsp.enable = true;
