@@ -1,72 +1,26 @@
 {
   keymaps = [
     {
-      mode = "n";
+      mode = [
+        "n"
+        "x"
+      ];
       key = "d";
       action = "\"_d";
     }
     {
-      mode = "n";
-      key = "dw";
-      action = "\"_dw";
-    }
-    {
-      mode = "n";
-      key = "dd";
-      action = "\"_dd";
-    }
-    {
-      mode = "n";
+      mode = [
+        "n"
+        "x"
+      ];
       key = "D";
       action = "\"_D";
     }
     {
-      mode = "v";
-      key = "d";
-      action = "\"_d";
-    }
-    {
-      mode = "v";
-      key = "dw";
-      action = "\"_dw";
-    }
-    {
-      mode = "v";
-      key = "dd";
-      action = "\"_dd";
-    }
-    {
-      mode = "v";
-      key = "D";
-      action = "\"_D";
-    }
-    {
-      mode = "x";
-      key = "d";
-      action = "\"_d";
-    }
-    {
-      mode = "x";
-      key = "dw";
-      action = "\"_dw";
-    }
-    {
-      mode = "x";
-      key = "dd";
-      action = "\"_dd";
-    }
-    {
-      mode = "x";
-      key = "D";
-      action = "\"_D";
-    }
-    {
-      mode = "i";
-      key = "<C-s>";
-      action = "<cmd>wa<cr>";
-    }
-    {
-      mode = "n";
+      mode = [
+        "i"
+        "n"
+      ];
       key = "<C-s>";
       action = "<cmd>wa<cr>";
     }
@@ -109,6 +63,19 @@
       mode = "n";
       key = "<leader>n";
       action = "<cmd>tabnew<cr>";
+    }
+    # Terminals send <C-_> for Ctrl+/; remap onto the built-in gc operator.
+    {
+      mode = "n";
+      key = "<C-_>";
+      action = "gcc";
+      options.remap = true;
+    }
+    {
+      mode = "x";
+      key = "<C-_>";
+      action = "gc";
+      options.remap = true;
     }
   ];
 }
