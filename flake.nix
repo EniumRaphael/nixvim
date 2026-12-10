@@ -38,6 +38,8 @@
           nvim = nixvim'.makeNixvimWithModule nixvimModule;
         in
         {
+          formatter = pkgs.nixfmt;
+
           checks = {
             default = nixvimLib.check.mkTestDerivationFromNixvimModule nixvimModule;
           };
