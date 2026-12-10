@@ -33,7 +33,6 @@
   opts = {
     autoindent = true;
     clipboard = "unnamed,unnamedplus";
-    columns = 80;
     expandtab = true;
     ignorecase = true;
     linebreak = true;
