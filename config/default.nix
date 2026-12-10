@@ -5,13 +5,11 @@
     ./settings/general.nix
     ./settings/keys.nix
 
+    ./plugins/autopair.nix
     ./plugins/bufferline.nix
     ./plugins/clangd.nix
     ./plugins/completion.nix
-    ./plugins/copilot.nix
     ./plugins/fastaction.nix
-    ./plugins/floaterm.nix
-    ./plugins/hardtime.nix
     ./plugins/hex.nix
     ./plugins/line.nix
     ./plugins/markview.nix
