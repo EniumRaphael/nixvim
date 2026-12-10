@@ -5,13 +5,16 @@
     settings = {
       defaults = {
         file_ignore_patterns = [
-          "$.o"
-          "$.d"
-          "$.git"
-          "a.out"
-          "node_modules"
-          "object"
-          "objects"
+          "%.o$"
+          "%.d$"
+          "%.lock$"
+          "^%.git/"
+          "^node_modules/"
+          "^build/"
+          "^result/"
+          "^object/"
+          "^objects/"
+          "^a%.out$"
         ];
       };
       pickers = {
