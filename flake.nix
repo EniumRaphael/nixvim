@@ -21,7 +21,7 @@
       ];
 
       perSystem =
-        { pkgs, system, ... }:
+        { system, ... }:
         let
           pkgs = import inputs.nixpkgs {
             inherit system;
@@ -32,8 +32,6 @@
           nixvimModule = {
             inherit pkgs;
             module = import ./config;
-            extraSpecialArgs = {
-            };
           };
           nvim = nixvim'.makeNixvimWithModule nixvimModule;
         in
@@ -42,6 +40,12 @@
 
           checks = {
             default = nixvimLib.check.mkTestDerivationFromNixvimModule nixvimModule;
+
+            lsp = pkgs.runCommand "nvim-lsp-check" { nativeBuildInputs = [ nvim ]; } ''
+              export HOME=$TMPDIR
+              nvim --headless -c "lua for _, s in ipairs({ 'rust_analyzer', 'clangd', 'nixd', 'gopls' }) do if not vim.lsp.config[s] then vim.api.nvim_err_writeln('missing LSP: ' .. s); vim.cmd('cquit 1') end end" -c q
+              touch $out
+            '';
           };
 
           packages = {
